@@ -1,0 +1,54 @@
+/* تنسيقات عامة للجسم */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* تنسيق الحاوية لتوسيط المحتوى */
+.container {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* عنوان الصفحة */
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* تنسيق مربع اللون بأبعاد ثابتة ولون افتراضي */
+#color-box {
+    width: 200px;
+    height: 200px;
+    background-color: #3498db; /* اللون الأزرق الافتراضي */
+    margin: 0 auto 20px auto;
+    border-radius: 10px;
+    transition: background-color 0.3s ease; /* إضافة تأثير سلس عند تغيير اللون */
+    border: 2px solid #ddd;
+}
+
+/* تصميم زر تغيير اللون */
+#change-color-btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #2ecc71; /* اللون الأخضر */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+/* تأثير عند تمرير الفأرة فوق الزر */
+#change-color-btn:hover {
+    background-color: #27ae60;
+}
